@@ -9,14 +9,14 @@ jobs:
     strategy:
       matrix:
         include:
-          - os: "ubuntu-22.04"
+          - os: "ubuntu-24.04"
             rid: "linux-x64"
             linker: "clang-13"
             imagetype: ubuntu
           - os: "windows-latest"
             rid: "win-x64"
             imagetype: windows
-          - os: "macos-14"
+          - os: "macos-15"
             rid: "osx-x64"
             imagetype: mac
     env:
