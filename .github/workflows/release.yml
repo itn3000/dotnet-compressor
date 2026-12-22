@@ -132,7 +132,7 @@ jobs:
     strategy:
       matrix:
         include:
-          - rid: osx-x64
+          - rid: osx-arm64
     permissions:
       contents: write
     environment: release
