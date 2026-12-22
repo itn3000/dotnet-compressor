@@ -11,7 +11,7 @@ jobs:
         include:
           - os: "ubuntu-24.04"
             rid: "linux-x64"
-            linker: "clang-13"
+            linker: "clang-16"
             imagetype: ubuntu
           - os: "windows-latest"
             rid: "win-x64"
