@@ -16,7 +16,7 @@ jobs:
             rid: "win-x64"
             imagetype: windows
           - os: "macos-15"
-            rid: "osx-x64"
+            rid: "osx-arm64"
             imagetype: mac
     env:
       CppCompilerAndLinker: ${{ matrix.linker }}
